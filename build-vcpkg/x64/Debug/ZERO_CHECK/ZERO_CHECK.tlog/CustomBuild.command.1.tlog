@@ -1,0 +1,10 @@
+^C:\USERS\USUARIO\DOWNLOADS\TALLER OPENCV\BUILD-VCPKG\CMAKEFILES\962B6BF4C73CE6488F9F5294396B3535\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/USUARIO/Downloads/Taller OpenCV" "-BC:/Users/USUARIO/Downloads/Taller OpenCV/build-vcpkg" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/USUARIO/Downloads/Taller OpenCV/build-vcpkg/TallerOpenCV.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

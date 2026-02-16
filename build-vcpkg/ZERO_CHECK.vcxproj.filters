@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\USUARIO\Downloads\Taller OpenCV\build-vcpkg\CMakeFiles\962b6bf4c73ce6488f9f5294396b3535\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{914D4747-3850-3375-8B17-02AEC557FF39}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

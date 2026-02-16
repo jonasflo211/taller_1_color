@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/USUARIO/Downloads/Taller OpenCV/build-vcpkg/cmake_install.cmake",
+		"C:/Users/USUARIO/Downloads/Taller OpenCV/build-vcpkg/src/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
